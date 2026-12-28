@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abalonium — Hexagonal Strategy Board Game</title>
+  <link rel="icon" type="image/svg+xml" href="logo.svg" />
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f4f7fb;
+      --card: #ffffff;
+      --fg: #141e2e;
+      --muted: #556378;
+      --accent: #0c58b3;
+      --accent-fg: #ffffff;
+      --border: rgba(20, 30, 46, 0.1);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #081224;
+        --card: #101d34;
+        --fg: #edf3fa;
+        --muted: #98abc4;
+        --accent: #38bdf8;
+        --accent-fg: #071526;
+        --border: rgba(255, 255, 255, 0.1);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.6;
+      padding: 40px 16px 56px;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 36px; }
+    header img { width: 120px; height: 120px; margin-bottom: 12px; }
+    h1 { margin: 0 0 8px; font-size: 2.3rem; letter-spacing: 0.02em; }
+    .tagline { color: var(--muted); font-size: 1.08rem; margin: 0 0 18px; }
+    .pills {
+      display: flex; flex-wrap: wrap; gap: 8px; justify-content: center;
+      margin-bottom: 24px;
+    }
+    .pill {
+      font-size: 0.85rem; font-weight: 600;
+      padding: 5px 12px; border-radius: 999px;
+      background: var(--card); border: 1px solid var(--border);
+      color: var(--muted);
+    }
+    .cta {
+      display: inline-block; text-decoration: none; font-weight: 700;
+      background: var(--accent); color: var(--accent-fg);
+      padding: 13px 26px; border-radius: 12px; font-size: 1rem;
+      box-shadow: 0 6px 20px rgba(12, 88, 179, 0.25);
+    }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px; margin: 28px 0 36px;
+    }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 14px; padding: 18px 20px;
+    }
+    .card h3 { margin: 0 0 6px; font-size: 1.02rem; }
+    .card p { margin: 0; font-size: 0.93rem; color: var(--muted); }
+    footer {
+      text-align: center; color: var(--muted); font-size: 0.9rem;
+      border-top: 1px solid var(--border); padding-top: 20px;
+    }
+    footer a { color: var(--accent); text-decoration: none; margin: 0 10px; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <img src="logo.svg" alt="Abalonium Logo" />
+      <h1>Abalonium</h1>
+      <p class="tagline">Hexagonal marble strategy game powered by an on-device neural-network AI.</p>
+      <div class="pills">
+        <span class="pill">One-time purchase</span>
+        <span class="pill">No ads</span>
+        <span class="pill">No subscriptions</span>
+        <span class="pill">Zero tracking</span>
+      </div>
+      <a class="cta" href="https://play.google.com/store/apps/details?id=com.github.gnudles.abalonium">
+        Get on Google Play
+      </a>
+    </header>
+
+    <section class="grid">
+      <div class="card">
+        <h3>Offline Neural AI</h3>
+        <p>Four difficulty tiers (Easy to Very Hard) powered by a fast on-device neural network and alpha-beta search.</p>
+      </div>
+      <div class="card">
+        <h3>Openings &amp; Randomizer</h3>
+        <p>Play Classic, Belgian Daisy, German Daisy, tactical variants, or generate and save balanced random openings.</p>
+      </div>
+      <div class="card">
+        <h3>Play vs Friend</h3>
+        <p>Hot-seat on one device, or share an invite link to play remotely over Nostr with ephemeral keys and no accounts.</p>
+      </div>
+      <div class="card">
+        <h3>Replay &amp; Export</h3>
+        <p>Review finished games with a move scrubber, auto-play, and compact text export/import.</p>
+      </div>
+    </section>
+
+    <footer>
+      <a href="privacy-policy.html">Privacy Policy</a>
+      &middot;
+      <a href="https://github.com/gnudles/abalonium">GitHub</a>
+      &middot;
+      <a href="https://play.google.com/store/apps/details?id=com.github.gnudles.abalonium">Google Play</a>
+    </footer>
+  </div>
+</body>
+</html>
