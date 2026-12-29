@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Join Game — Abalonium</title>
+  <link rel="icon" type="image/svg+xml" href="logo.svg" />
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f4f7fb;
+      --card: #ffffff;
+      --fg: #141e2e;
+      --muted: #556378;
+      --accent: #0c58b3;
+      --accent-fg: #ffffff;
+      --border: rgba(20, 30, 46, 0.1);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #081224;
+        --card: #101d34;
+        --fg: #edf3fa;
+        --muted: #98abc4;
+        --accent: #38bdf8;
+        --accent-fg: #071526;
+        --border: rgba(255, 255, 255, 0.1);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      padding: 24px 16px;
+    }
+    .card {
+      width: 100%;
+      max-width: 420px;
+      text-align: center;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px 24px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+    }
+    img { width: 88px; height: 88px; margin-bottom: 12px; }
+    h1 { margin: 0 0 8px; font-size: 1.55rem; }
+    p { margin: 0 0 22px; color: var(--muted); font-size: 0.95rem; line-height: 1.5; }
+    .btn {
+      display: block;
+      width: 100%;
+      text-decoration: none;
+      font-weight: 700;
+      padding: 13px 18px;
+      border-radius: 12px;
+      font-size: 1rem;
+      margin-bottom: 10px;
+      cursor: pointer;
+      border: 1px solid transparent;
+    }
+    .primary { background: var(--accent); color: var(--accent-fg); }
+    .secondary { background: transparent; color: var(--fg); border-color: var(--border); }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img src="logo.svg" alt="Abalonium Logo" />
+    <h1>You're invited to play!</h1>
+    <p id="status">Tap below to open this match in <strong>Abalonium</strong>.</p>
+    <a id="openBtn" class="btn primary" href="abalonium://join">Open in Abalonium</a>
+    <a class="btn secondary" href="https://play.google.com/store/apps/details?id=com.github.gnudles.abalonium">Get Abalonium on Google Play</a>
+  </div>
+  <script>
+    (function () {
+      var qs = window.location.search || "";
+      var deepLink = "abalonium://join" + qs;
+      var btn = document.getElementById("openBtn");
+      btn.href = deepLink;
+      if (qs.indexOf("id=") !== -1) {
+        // Attempt to open the app automatically once the page loads.
+        setTimeout(function () {
+          window.location.href = deepLink;
+        }, 120);
+      } else {
+        document.getElementById("status").textContent =
+          "Ask your friend to send a valid Abalonium invite link.";
+      }
+    })();
+  </script>
+</body>
+</html>

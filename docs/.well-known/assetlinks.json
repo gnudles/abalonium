@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.github.gnudles.abalonium",
+      "sha256_cert_fingerprints": [
+        "6A:7F:D2:A2:FD:9A:62:C1:BD:E8:14:B3:9B:F3:3B:19:5F:6B:BD:65:04:27:39:E8:87:83:CB:8F:21:1A:51:41"
+      ]
+    }
+  }
+]
