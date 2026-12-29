@@ -51,7 +51,7 @@
 <body>
   <main>
     <h1>Privacy Policy — Abalonium</h1>
-    <p class="meta">Effective date: December 28, 2026 &middot; Package ID: <code>com.github.gnudles.abalonium</code></p>
+    <p class="meta">Effective date: December 29, 2026 &middot; Package ID: <code>com.github.gnudles.abalonium</code></p>
 
     <p>
       <strong>Abalonium</strong> is an offline-first hexagonal strategy board game.
@@ -61,20 +61,21 @@
 
     <h2>1. Information Stored Locally on Your Device</h2>
     <p>
-      Game settings (theme, AI strength, starting player), in-progress solo games,
-      recent match history, and saved custom openings are stored strictly locally on
-      your device using standard OS preferences storage. This data never leaves your device.
+      Game settings (theme, AI strength, starting player, optional multiplayer nickname),
+      in-progress solo games, recent match history, and saved custom openings are stored
+      strictly locally on your device using standard OS preferences storage. This data
+      never leaves your device unless you explicitly join or host an online match.
     </p>
 
-    <h2>2. Optional Online Multiplayer (Play vs Friend)</h2>
+    <h2>2. Optional Online Multiplayer (Play vs Friends)</h2>
     <p>
-      Abalonium includes an optional peer-to-peer-style <em>Play vs Friend</em> mode
+      Abalonium includes an optional 2-player and 3-player <em>Play vs Friend</em> mode
       powered by the open Nostr protocol. Network connections are made <strong>only</strong>
       when you explicitly choose to host or join an online match:
     </p>
     <ul>
-      <li>Each match generates a temporary, random cryptographic keypair (no account, email, name, or persistent identifier is used).</li>
-      <li>Only game room identifiers and board move coordinates (e.g. <code>I5=&gt;G5</code>) are published to public Nostr relays (<code>wss://relay.damus.io</code>, <code>wss://nos.lol</code>, <code>wss://relay.primal.net</code>) with a 24-hour expiration tag (NIP-40).</li>
+      <li>Each match generates a temporary, random cryptographic keypair (no account, email, real name, or persistent identifier is used).</li>
+      <li>Only game room identifiers, board move coordinates (e.g. <code>I5=&gt;G5</code>), and your optional display nickname (if you choose to enter one) are shared in invite links and published to public Nostr relays (<code>wss://relay.damus.io</code>, <code>wss://nos.lol</code>, <code>wss://relay.primal.net</code>) with a 24-hour expiration tag (NIP-40).</li>
       <li>Public Nostr relays are independent third-party servers that may process standard network metadata (such as IP addresses) in accordance with their own policies.</li>
     </ul>
 

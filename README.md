@@ -23,9 +23,9 @@
 
 ## Features
 
-- **Strong Offline Neural AI** — Powered by a custom dihedral-symmetric neural network with alpha-beta search across 4 strength levels (*Easy, Medium, Hard, Very Hard*). Runs 100% on-device with no internet required.
+- **Fast Offline Neural AI** — Powered by a native Rust-accelerated dihedral-symmetric neural network with alpha-beta search across 4 strength levels (*Easy, Medium, Hard, Very Hard*). Runs 100% on-device with no internet required.
 - **Classic & Custom Openings** — Play *Classic*, *Belgian Daisy*, *German Daisy*, tactical variants, or generate and save your own balanced random openings.
-- **Play vs Friend (Hot Seat & Online)** — Pass-and-play on one device, or challenge a friend remotely using shareable invite links over the open Nostr protocol (ephemeral keys, no accounts required).
+- **2-Player & 3-Player Modes (Hot Seat & Online)** — Pass-and-play on one device, or challenge 1 or 2 friends remotely using shareable invite links over the open Nostr protocol (ephemeral keys, optional nicknames, no accounts required).
 - **Replay, Export & Learn** — Step through past games with a timeline scrubber, auto-play, or export/import matches in compact text notation (`B: / W: / M:`).
 - **4 Board Themes** — *Classic Stone*, *Warm Wood*, *Midnight Slate*, and *Emerald Felt*.
 - **Respects Your Privacy** — Paid upfront, zero ads, zero analytics, zero tracking.
