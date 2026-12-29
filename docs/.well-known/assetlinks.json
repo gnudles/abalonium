@@ -5,6 +5,8 @@
       "namespace": "android_app",
       "package_name": "com.github.gnudles.abalonium",
       "sha256_cert_fingerprints": [
+        "0C:D0:EF:F0:DE:65:C6:99:9D:E1:6D:23:A1:FF:1A:F2:F7:9D:0A:22:B2:C5:A8:A6:55:1C:C7:F0:87:AC:31:39",
+        "77:8C:8F:07:65:D2:20:8E:E9:1E:60:AA:CD:12:2D:25:7D:46:66:11:CC:E3:A1:3E:78:39:DA:A0:F2:8E:0D:CA",
         "6A:7F:D2:A2:FD:9A:62:C1:BD:E8:14:B3:9B:F3:3B:19:5F:6B:BD:65:04:27:39:E8:87:83:CB:8F:21:1A:51:41"
       ]
     }
